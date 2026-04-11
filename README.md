@@ -46,7 +46,7 @@ ExtSentry Guard compares your installed browser extensions against the [ExtSentr
 
 ### Chrome Web Store
 
-Install from the [Chrome Web Store](#) (link coming soon).
+Install from the [Chrome Web Store](https://chromewebstore.google.com/detail/extsentry-guard/oiapejoklmgleheehkpgnpgmpibmoppm) !
 
 ### Manual install (developer mode)
 
